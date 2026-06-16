@@ -36,11 +36,6 @@ I am sure you'll agree if you try it out for yourself.
 
 **I hope this package helps speed up your workflow :>**
 
-If you like my work, please help me stay motivated by supporting me <3
-
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=48LL4MH9YQ3PE)
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/christophermadsen)
-
 ## Prerequisites
 The `ruff` command-line tool must be installed and be available in your
 system's PATH, for more information see:
@@ -355,3 +350,9 @@ config, so you'll know what to update.
 (pyproject.toml / ruff.toml), `replace-buffer-contents` for preserving
 markers and undo history, error reporting with exit codes and stderr,
 `unwind-protect` for temp file cleanup, and lazy-loaded org dependencies.
+
+## Buy Me a Coffee
+If you like what I do, you can buy me a coffee to keep me going <3
+
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=48LL4MH9YQ3PE)
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/christophermadsen)
